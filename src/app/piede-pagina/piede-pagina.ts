@@ -6,4 +6,6 @@ import { Component } from '@angular/core';
   styleUrl: './piede-pagina.css',
   templateUrl: './piede-pagina.html',
 })
-export class PiedePagina {}
+export class PiedePagina {
+  luogo: string = "Cortile della scuola · 6 giugno 2027"
+}
