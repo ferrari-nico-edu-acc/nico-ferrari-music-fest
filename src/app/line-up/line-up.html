@@ -1,1 +1,3 @@
-<app-band-card></app-band-card>
+@for (nome_band of band; track nome_band) {
+    <app-band-card [nome]="nome_band"></app-band-card>
+}

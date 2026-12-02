@@ -7,4 +7,6 @@ import { BandCard } from '../band-card/band-card';
   styleUrl: './line-up.css',
   templateUrl: './line-up.html',
 })
-export class LineUp {}
+export class LineUp {
+  band: string[] = ["I Bulloni Svitati", "Lunedì Mattina", "Sinapsi", "Ritardo Giustificato", "Wi-Fi Assente", "Compito in Classe"]
+}
