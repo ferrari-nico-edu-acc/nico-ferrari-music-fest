@@ -8,4 +8,5 @@ import { Component } from '@angular/core';
 })
 export class PiedePagina {
   luogo: string = "Cortile della scuola · 6 giugno 2027"
+  sponsor: string[] = ["Pizzeria da Gino", "Cartoleria Galvani", "Bar Ricreazione"]
 }
