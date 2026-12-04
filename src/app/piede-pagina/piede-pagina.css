@@ -9,6 +9,7 @@
     background-color: #1d1b4c;
     color: white;
     ul {
+        padding-left: 0;
         list-style: none;
         display: flex;
         gap: 20px;
